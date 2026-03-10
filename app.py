@@ -18,7 +18,7 @@ st.set_page_config(
 
 # Title
 st.title("🔍 Research Assistant Agent")
-st.markdown("*Ask me anything and I'll research it for you!*")
+st.markdown("*Ask me anything and I'll research it for you using web search and knowledge base!*")
 
 # Initialize session state
 if 'messages' not in st.session_state:
@@ -60,7 +60,7 @@ if prompt := st.chat_input("What would you like to research?"):
     
     # Get agent response
     with st.chat_message("assistant"):
-        with st.spinner("🔍 Researching..."):
+        with st.spinner("🔍 Researching... (searching web and knowledge base)"):
             response = st.session_state.agent.run(prompt)
             st.markdown(response)
     
@@ -74,10 +74,39 @@ with st.sidebar:
     This Research Assistant uses:
     - 🤖 **LangChain Agents** for orchestration
     - 🔍 **Web Search** for current information
+    - 📚 **RAG System** with vector database
     - 💬 **GPT-4** for intelligent responses
     - 🧠 **Memory** to maintain context
     
-    Ask me anything and I'll find the answer!
+    **Knowledge Base Topics:**
+    - AI and Machine Learning
+    - Large Language Models (LLMs)
+    - RAG Systems
+    - Agentic AI
+    - Vector Databases
+    - LangChain Framework
+    - Prompt Engineering
+    - Future of AI
+    
+    Ask me anything and I'll search both the web 
+    and knowledge base to find the best answer!
+    """)
+    
+    st.header("Try asking:")
+    st.markdown("""
+    **Knowledge Base Questions:**
+    - "What is RAG?"
+    - "Explain vector databases"
+    - "What are AI agents?"
+    - "Tell me about LangChain"
+    
+    **Web Search Questions:**
+    - "Latest AI news today"
+    - "Current tech trends 2026"
+    
+    **Hybrid Questions:**
+    - "AI trends and innovations"
+    - "Compare RAG approaches"
     """)
     
     if st.button("Clear Chat"):
@@ -86,4 +115,4 @@ with st.sidebar:
 
 # Footer
 st.markdown("---")
-st.markdown("Built with LangChain, OpenAI GPT-4, and Streamlit | © 2026 Ajay Kumar Sathri")
+st.markdown("Built with LangChain, OpenAI GPT-4, RAG, and Streamlit | © 2026 Ajay Kumar Sathri")
