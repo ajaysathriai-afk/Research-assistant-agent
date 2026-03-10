@@ -36,7 +36,7 @@ research-assistant-agent/
 
 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/ajaysathriai-afk/Research-assistant-agent>
 cd research-assistant-agent
 ```
 
@@ -71,7 +71,7 @@ streamlit run app.py
 
 ## Live Demo
 
-[Add your deployed link here]
+[https://ajaysathri-research-assistant-agent.hf.space/]
 
 ## Author
 
