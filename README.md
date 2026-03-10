@@ -1,3 +1,13 @@
+---
+title: Research Assistant Agent
+emoji: 🔎
+colorFrom: blue
+colorTo: purple
+sdk: streamlit
+app_file: app.py
+pinned: false
+---
+
 # 🔍 Research Assistant Agent
 
 An intelligent research assistant powered by LangChain, GPT-4, and web search capabilities.
